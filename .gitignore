@@ -34,3 +34,4 @@ dev_update/
 submodules/
 submodules/kubric/
 submodules/recurrentgemma/
+checkpoints/
