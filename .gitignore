@@ -22,3 +22,15 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+
+# other directories to ignore
+.github/
+.obsidian/
+.ruff_cache/
+.venv/
+.python-version
+
+dev_update/
+submodules/
+submodules/kubric/
+submodules/recurrentgemma/
